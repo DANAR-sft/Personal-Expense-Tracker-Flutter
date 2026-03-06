@@ -1,0 +1,20 @@
+Analyzing personal_expense_tracker...                           
+
+  error - Target of URI doesn't exist: '../models/transaction.dart' - lib\services\expense_provider.dart:3:8 - uri_does_not_exist
+  error - The name 'Transaction' isn't a type, so it can't be used as a type argument - lib\services\expense_provider.dart:6:12 - non_type_as_type_argument
+  error - The name 'Transaction' isn't a type, so it can't be used as a type argument - lib\services\expense_provider.dart:7:8 - non_type_as_type_argument
+  error - The name 'Transaction' isn't a type, so it can't be used as a type argument - lib\services\expense_provider.dart:9:8 - non_type_as_type_argument
+  error - The property 'amount' can't be unconditionally accessed because the receiver can be 'null' - lib\services\expense_provider.dart:12:60 - unchecked_use_of_nullable_value
+  error - The name 'Transaction' isn't a type, so it can't be used as a type argument - lib\services\expense_provider.dart:16:42 - non_type_as_type_argument
+  error - The property 'date' can't be unconditionally accessed because the receiver can be 'null' - lib\services\expense_provider.dart:19:36 - unchecked_use_of_nullable_value
+  error - The property 'date' can't be unconditionally accessed because the receiver can be 'null' - lib\services\expense_provider.dart:19:53 - unchecked_use_of_nullable_value
+  error - Undefined class 'Transaction' - lib\services\expense_provider.dart:23:31 - undefined_class
+  error - The property 'date' can't be unconditionally accessed because the receiver can be 'null' - lib\services\expense_provider.dart:27:36 - unchecked_use_of_nullable_value
+  error - The property 'date' can't be unconditionally accessed because the receiver can be 'null' - lib\services\expense_provider.dart:27:53 - unchecked_use_of_nullable_value
+  error - The property 'id' can't be unconditionally accessed because the receiver can be 'null' - lib\services\expense_provider.dart:33:40 - unchecked_use_of_nullable_value
+  error - Target of URI doesn't exist: '../models/transaction.dart' - lib\widgets\add_transaction_bottom_sheet.dart:5:8 - uri_does_not_exist
+  error - The method 'Transaction' isn't defined for the type '_AddTransactionBottomSheetState' - lib\widgets\add_transaction_bottom_sheet.dart:38:25 - undefined_method
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\widgets\add_transaction_bottom_sheet.dart:129:15 - deprecated_member_use
+  error - Target of URI doesn't exist: '../models/transaction.dart' - lib\widgets\transaction_item.dart:3:8 - uri_does_not_exist
+  error - Undefined class 'Transaction' - lib\widgets\transaction_item.dart:6:9 - undefined_class
+
